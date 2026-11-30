@@ -1,0 +1,65 @@
+# ──────────────────────────────────────────────
+# OxCart Sentinel – .gitignore
+# ──────────────────────────────────────────────
+
+# ── Secrets and credentials (NEVER commit) ────
+*.pem
+*.ppk
+*.key
+*.crt
+*.p12
+id_rsa*
+id_ed25519*
+.env
+.env.*
+*.env
+credentials
+credentials.*
+.aws/
+*.tfstate
+*.tfstate.*
+secrets.*
+*secret*.json
+
+# ── Python environment and caches ─────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# ── Data ──────────────────────────────────────
+# Raw AWS exports contain the AWS account ID and third-party IPs.
+# Simulator logs contain the lab's public IP address.
+# UNSW-NB15 is ~590 MB and is obtained from the official source.
+# The folder structure is kept via .gitkeep files.
+data/**/*.csv
+data/**/*.zip
+data/**/*.parquet
+data/**/*.json
+data/**/*.gz
+
+# Deliberately sanitised sample outputs are allowed:
+!docs/samples/*.csv
+
+# The outbound simulator writes to the current directory
+/outbound_ground_truth.csv
+
+# ── Models and experiment artefacts ───────────
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# ── Editors and OS files ──────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
