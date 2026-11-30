@@ -1,0 +1,17 @@
+# OxCart Sentinel – Python dependencies
+# Developed on Python 3.12 (Windows, PowerShell, venv).
+#
+# Everything below is what the CURRENT scripts import.
+pandas>=2.2
+numpy>=1.26
+requests>=2.31      # src/simulator/normal_traffic.py and http_burst.py only
+
+# External tools (not pip packages), needed by some simulators:
+#   - nmap            -> src/simulator/port_scan.py
+#   - OpenSSH client  -> src/simulator/failed_logins.py
+
+# ── Planned, NOT used by any script yet ───────
+# Uncomment when src/models/ gains code.
+# scikit-learn>=1.5   # Isolation Forest, Random Forest, metrics
+# matplotlib>=3.9     # evaluation plots
+# torch               # Autoencoder (first planned deep-learning model)
